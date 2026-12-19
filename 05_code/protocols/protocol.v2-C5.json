@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "study_id": "hamlet-six-conditions-v2",
+  "condition2": "direct",
+  "definition_play_timing": "before_play",
+  "context_strategy": "fresh_explicit_replay",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "conditions": [
+    "C5"
+  ],
+  "replicates": 1,
+  "discussion_rounds": 1,
+  "max_workers": 1,
+  "order_seed": 20261026,
+  "max_calls": 12,
+  "per_call_list_usd": "6.00",
+  "total_list_usd": "40.00",
+  "timeout_seconds": 3600,
+  "max_raw_bytes": 30000000,
+  "max_packet_bytes": 16000000,
+  "claude_command": "<Claude Code CLI 2.1.308 실행 파일>",
+  "assets": {
+    "play": {
+      "path": "<Folger 『햄릿』 본문 FTLN 0001–4167, 서문·판본명 제거>",
+      "media_type": "text/plain"
+    },
+    "theatre": [
+      {
+        "path": "inputs/plan-1.png",
+        "media_type": "image/png",
+        "identity_reviewed_sha256": "4c038841a94062f968f90f785efc90ddf3a0f1ba72f44f2ab709efd758ab0b5a"
+      }
+    ],
+    "cast": {
+      "path": "inputs/cast.txt",
+      "media_type": "text/plain"
+    },
+    "city": {
+      "path": "inputs/city.txt",
+      "media_type": "text/plain"
+    }
+  },
+  "observer": {
+    "mode": "artifact"
+  },
+  "claude_config_dir": "<실험 전용 빈 설정 폴더>"
+}
